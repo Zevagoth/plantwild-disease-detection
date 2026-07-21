@@ -1,0 +1,30 @@
+[project]
+name = "plantwild-disease-detection"
+version = "0.1.0"
+description = "ConvNeXt-Base for Plant Disease Detection on PlantWild (in-the-wild images)"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "Pillow",
+    "tqdm",
+    "python-docx",
+    "python-pptx",
+    "opencv-python",
+    "huggingface-hub",
+    "datasets",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }

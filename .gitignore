@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+outputs/
+*.pt
+*.pth
+*.tar.gz
+.DS_Store
